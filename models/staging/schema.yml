@@ -1,0 +1,52 @@
+
+version: 2
+
+models:
+  - name: stg_googleplaystore
+    description: "Cleans and standardizes Google Play Store app data from the Bronze layer."
+    columns:
+      - name: app_name
+        data_tests:
+          - not_null
+      - name: category
+        data_tests:
+          - not_null
+      - name: reviews
+        data_tests:
+          - not_null
+      - name: installs
+        data_tests:
+          - not_null
+      - name: price
+        data_tests:
+          - not_null
+      - name: content_rating
+        data_tests:
+          - not_null
+      - name: genres
+        data_tests:
+          - not_null
+      - name: last_updated
+        data_tests:
+          - not_null
+
+  - name: stg_googleplaystore_user_reviews
+    description: "Cleans and standardizes Google Play Store user review data, including sentiment information."
+    columns:
+      - name: app
+        data_tests:
+          - not_null
+
+      - name: translated_review
+        data_tests:
+          - not_null
+      - name: sentiment
+        data_tests:
+          - not_null
+      - name: sentiment_polarity
+        data_tests:
+          - not_null
+      - name: sentiment_subjectivity
+        data_tests:
+          - not_null
+      

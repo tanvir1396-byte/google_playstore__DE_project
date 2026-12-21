@@ -1,0 +1,42 @@
+
+version: 2
+
+models:
+  - name: mart_app_performance
+    description: "Provides app-level performance metrics, including ratings, installs, review counts, and sentiment metrics."
+    columns:
+      - name: app_name
+        data_tests:
+          - not_null
+          - unique
+      - name: category
+        data_tests:
+          - not_null
+      - name: total_reviews
+        data_tests:
+          - not_null
+
+  - name: mart_category_performance
+    description: "Summarizes app performance by category, including average ratings, total installs, and review sentiment counts."
+    columns:
+      - name: category
+        data_tests:
+          - not_null
+          - unique
+      - name: total_apps
+        data_tests:
+          - not_null
+
+  - name: mart_review_sentiment
+    description: "Provides app-level review sentiment counts and percentages for positive, negative, and neutral reviews."
+    columns:
+      - name: app_name
+        data_tests:
+          - not_null
+          - unique
+      - name: category
+        data_tests:
+          - not_null
+      - name: total_reviews
+        data_tests:
+          - not_null
