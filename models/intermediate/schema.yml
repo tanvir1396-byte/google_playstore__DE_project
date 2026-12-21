@@ -1,0 +1,26 @@
+
+version: 2
+
+models:
+  - name: int_app_review_metrics
+    description: "Combines app information with user reviews and calculates review counts and sentiment metrics for each app."
+    columns:
+      - name: app_name
+        data_tests:
+          - not_null
+          - unique
+      - name: category
+        data_tests:
+          - not_null
+      - name: total_reviews
+        data_tests:
+          - not_null
+      - name: positive_reviews
+        data_tests:
+          - not_null
+      - name: negative_reviews
+        data_tests:
+          - not_null
+      - name: neutral_reviews
+        data_tests:
+          - not_null
