@@ -3,3 +3,7 @@
 target/
 dbt_packages/
 logs/
+config.py
+__pycache__/
+*.pyc
+raw_data/*.csv
